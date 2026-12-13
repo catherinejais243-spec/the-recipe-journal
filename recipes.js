@@ -62,7 +62,7 @@ const recipes = [
   category: "Desserts",
   time: "5 min",
   description: "A soft, moist chocolate cake made in a mug. A quick dessert for chocolate cravings.",
-  image: "images/mug-cake.png.jpg",
+  image: "mug-cake.png.jpg",
   ingredients: [
     "4 tbsp all-purpose flour",
     "2 tbsp sugar",
