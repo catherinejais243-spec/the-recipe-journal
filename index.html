@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Recipe Journal — a collection of recipes made, loved and saved along the way.">
+  <title>The Recipe Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#">the recipe journal<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#recipes">RECIPES</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+  </header>
+
+  <main>
+   
+<section class="hero">
+  <div class="hero-content">
+    <p class="hero-label">A LITTLE SPACE FOR GOOD FOOD</p>
+
+    <h1>The Recipe Journal</h1>
+
+    <p class="hero-description">
+      A collection of recipes, little kitchen experiments,
+      and dishes worth making again.
+    </p>
+
+    <a href="#recipes" class="hero-button">
+      Explore Recipes
+    </a>
+  </div>
+
+  <div class="hero-image">
+    <img
+      src="images/main-photo.png"
+      alt="A collection of homemade sweet and savoury dishes"
+    />
+  </div>
+</section>
+
+
+    <section class="recipe-section" id="recipes">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SOMETHING FOR EVERY CRAVING</p>
+          <h2>From the kitchen</h2>
+        </div>
+        <span class="recipe-count" id="recipeCount"></span>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Find a recipe..." aria-label="Search recipes"></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All</button>
+          <button class="filter" data-category="Breakfast">Breakfast</button>
+          <button class="filter" data-category="Main course">Main course</button>
+          <button class="filter" data-category="Desserts">Desserts</button>
+          <button class="filter" data-category="Snacks">Snacks</button>
+          <button class="filter" data-category="Drinks">Drinks</button>
+        </div>
+      </div>
+
+      <div class="recipe-grid" id="recipeGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No recipes found. Try another search.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">A NOTE FROM THE KITCHEN</p>
+      <h2>Recipes worth<br><em>coming back to.</em></h2>
+      <p>This is a growing collection of everyday favourites, little experiments and dishes worth making again. Nothing too complicated — just good food, one recipe at a time.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="wordmark" href="#">the recipe journal<span>.</span></a>
+    <p>Made with care, and a little bit of curiosity.</p>
+  </footer>
+
+  <dialog id="recipeDialog" class="recipe-dialog">
+    <button class="close-dialog" id="closeDialog" aria-label="Close recipe">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="recipes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
